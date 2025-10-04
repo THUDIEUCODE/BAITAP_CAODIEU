@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Baitap7</string>
+
+    <string name="user_name">User Name</string>
+    <string name="password_hint">********</string>
+    <string name="login_me">LOGIN ME</string>
+    <string name="lost_password">Lost password ?</string>
+    <string name="prompt_enter_username">Vui lòng nhập User Name!</string>
+    <string name="desc_app_logo">Application Logo</string>
+
+    <string name="profile_title">Profile</string>
+    <string name="back_button">&lt; Back</string>
+    <string name="default_profile_name">Profile Name</string>
+    <string name="default_friends">125 Friends</string>
+    <string name="default_followers">250 Followers</string>
+
+    <string name="display_username_format">User Name: %s</string>
+    <string name="display_email">Email: %s@example.com</string>
+    <string name="display_phone">Phone: +99 999 555 222</string>
+    <string name="display_skype">Skype: me007</string>
+    <string name="display_web">Web: cssauthor.com/</string>
+
+    <string name="toast_back_to_login">Quay lại màn hình Login!</string>
+    <string name="desc_logout">Logout Icon</string>
+    <string name="desc_settings">Settings Icon</string>
+    <string name="desc_avatar">User Avatar</string>
+
+</resources>
